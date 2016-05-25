@@ -1,0 +1,45 @@
+### 1. Source Codes ###
+The controller for the admin management features are located in here: 
+
+https://github.com/jodiprayogo/carasa/blob/master/app/Http/Controllers/PageController.php
+
+### 2. Registering an Admin ###
+
+**Landing Page**
+
+![](https://github.com/jodiprayogo/carasa/blob/master/Screenshot_2016-05-25_20-56-12ijwd.png)
+
+The functions that are responsible for the admin registration can be found in the URL above and they are : 
+
+**a. createAdmin**
+
+This function returns an admin registration form page to the browser.
+
+![](https://github.com/jodiprayogo/carasa/blob/master/Screenshot_2016-05-25_20-00-05.png)
+
+**b. registerAdmin**
+
+This function connects the registration to the database and saves the registration parameters by calling adminSaver
+
+![](https://github.com/jodiprayogo/carasa/blob/master/Screenshot_2016-05-25_20-48-28.png)
+
+**adminSaver**
+
+This function is used to save form parameters for admin registration and editing.
+
+![](https://github.com/jodiprayogo/carasa/blob/master/Screenshot_2016-05-25_20-48-43.png)
+
+**What To Do**
+
+Just put your name, preferred username, email and preferred password in the form. There will be form validations. The form validations available are empty input checking, username checking, and email checking. You have to fill all form inputs. If you put an already existing email or username, a warning will be given to youon the landing page.
+
+
+
+
+
+
+
+
+
+
+
