@@ -9,7 +9,7 @@ https://github.com/jodiprayogo/carasa/blob/master/app/Http/Controllers/PageContr
 Click the plus ('+') button in the admin management page.
 
 **Landing Page**
-![](https://github.com/jodiprayogo/carasa/blob/master/Screenshot_2016-05-25_20-56-12ijwd.png)
+![](https://github.com/jodiprayogo/carasa/blob/master/public/img/wiki/Screenshot_2016-05-25_20-56-12ijwd.png)
 
 The functions that are responsible for the admin registration can be found in the URL above and they are : 
 
@@ -17,19 +17,19 @@ The functions that are responsible for the admin registration can be found in th
 
 This function returns that the returns the landing page to the browser.
 
-![](https://github.com/jodiprayogo/carasa/blob/master/Screenshot_2016-05-25_20-00-05.png)
+![](https://github.com/jodiprayogo/carasa/blob/master/public/img/wiki/Screenshot_2016-05-25_20-00-05.png)
 
 **b. registerAdmin**
 
 This function connects the registration to the database and saves the registration parameters by calling adminSaver
 
-![](https://github.com/jodiprayogo/carasa/blob/master/Screenshot_2016-05-25_20-48-28.png)
+![](https://github.com/jodiprayogo/carasa/blob/master/public/img/wiki/Screenshot_2016-05-25_20-48-28.png)
 
 **adminSaver**
 
 This function is used to save form parameters for admin registration and editing.
 
-![](https://github.com/jodiprayogo/carasa/blob/master/Screenshot_2016-05-25_20-48-43.png)
+![](https://github.com/jodiprayogo/carasa/blob/master/public/img/wiki/Screenshot_2016-05-25_20-48-43.png)
 
 **What To Do**
 
@@ -41,7 +41,7 @@ Note : the url has /username suffix, and the username is the admin username that
 
 **Landing Page**
 
-![](https://github.com/jodiprayogo/carasa/blob/master/Screenshot_2016-05-25_21-05-44.png)
+![](https://github.com/jodiprayogo/carasa/blob/master/public/img/wiki/Screenshot_2016-05-25_21-05-44.png)
 
 The responsible functions are : 
 
@@ -49,13 +49,13 @@ The responsible functions are :
 
 Returns the landing page to the browser
 
-![](https://github.com/jodiprayogo/carasa/blob/master/Screenshot_2016-05-25_21-05-44.png)
+![](https://github.com/jodiprayogo/carasa/blob/master/public/img/wiki/Screenshot_2016-05-25_21-05-44.png)
 
 **b.saveAdmin**
 
 Save the edited admin parameters
 
-![](https://github.com/jodiprayogo/carasa/blob/master/Screenshot_2016-05-25_21-11-17.png)
+![](https://github.com/jodiprayogo/carasa/blob/master/public/img/wiki/Screenshot_2016-05-25_21-11-17.png)
 
 **What To Do**
 
@@ -67,7 +67,7 @@ The only function responsible for this is the delete admin
 
 **deleteAdmin**
 
-![](https://github.com/jodiprayogo/carasa/blob/master/Screenshot_2016-05-25_21-24-24.png)
+![](https://github.com/jodiprayogo/carasa/blob/master/public/img/wiki/Screenshot_2016-05-25_21-24-24.png)
 
 **What To Do**
 Just click delete on one of the admins in the admin management page and you're done. Warning : No yes/no question will be given for this process.
