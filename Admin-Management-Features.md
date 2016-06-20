@@ -3,15 +3,12 @@ The controller for the admin management features are located in here:
 
 https://github.com/jodiprayogo/carasa/blob/master/app/Http/Controllers/PageController.php
 
-**Landing Page**
-![](https://github.com/jodiprayogo/carasa/blob/master/app/Http/Controllers/PageController.php)
 
 ### 2. Registering an Admin ###
 
 Click the plus ('+') button in the admin management page.
 
 **Landing Page**
-
 ![](https://github.com/jodiprayogo/carasa/blob/master/Screenshot_2016-05-25_20-56-12ijwd.png)
 
 The functions that are responsible for the admin registration can be found in the URL above and they are : 
